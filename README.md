@@ -63,3 +63,10 @@ MPI-библиотек), поэтому перед сборкой загружа
 - [efficiency.png](https://github.com/Markarov-N/parallel_programing_lab3/blob/main/efficiency.png) — эффективность `E(p) = S(p)/p`.
 
 > Исходные данные для графиков захардкожены в [`plots.py`](https://github.com/Markarov-N/parallel_programing_lab3/blob/main/plots.py); чтобы перерисовать после новых прогонов — обнови словарь `T` и выполни `python3 plots.py`.
+
+##  Сборка
+# MPI-программа
+mpicc -std=c99 -O2 -o matrix_mpi matrix_mpi.c
+
+# Генератор матриц
+gcc -std=c99 -O2 -o gen_matrix gen_matrix.c
